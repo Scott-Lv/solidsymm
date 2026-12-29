@@ -1,0 +1,109 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title> Rotation Symmetry of Crystals </title>
+</head>
+<script type="module">
+  // Import the Mathfield and Compute Engine libraries
+  import "https://esm.run/mathlive";
+  import "https://esm.run/@cortex-js/compute-engine";
+    // JavaScript code will be added here
+</script>
+<body>
+
+<table border="0" width="65%">
+	<tr>
+		<td width="26">　</td>
+		<td>　</td>
+		<td width="27">　</td>
+	</tr>
+	<tr>
+		<td width="26">　</td>
+		<td>
+		<p align="justify">　</p>
+		<p align="center"><font face="微软雅黑"><span class><font size="4">&nbsp;&nbsp;</font><b><font color="#3366FF" size="5">&nbsp;&nbsp; </font>
+		</b></span></font><b><font face="微软雅黑" size="5" color="#9933FF">Rotation
+		</font><font face="微软雅黑" size="5" color="#9933FF">Operation 转动操作</font></b></p>
+		<hr>
+		<p style="text-align: justify; text-justify: inter-ideograph; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+		<span style="font-weight: 400" class><font size="4" face="微软雅黑">&nbsp;</font></span><b><font color="#FF0066" size="5" face="Microsoft JhengHei">晶体的旋转对称性</font></b></p>
+		<ul>
+			<li>
+			<p align="justify"><font face="微软雅黑" size="4"><b>
+			<font color="#33CC33">旋转对称（旋转轴）：</font></b><font color="#333333">绕某轴旋转一定角度后晶体复原。晶体中只存在1、2、3、4、6 次旋转轴（不能有 5 次或 7 次及以上，这是由晶格平移周期性决定的）;</font></font></p></li>
+		</ul>
+		<p align="justify">
+		<font face="微软雅黑" size="4">&nbsp;&nbsp;&nbsp;&nbsp;
+		<font color="#333333">由于晶体周期性的限制，旋转轴只能为1、2、3、4、6次，不允许5次和大于6次的轴（这是晶体学与分子对称性的根本区别）。</font></font></p>
+		<p align="center">
+		<img border="0" src="01symm_fig01.png" width="438" height="184"></p>
+		<p> <font color="#6699FF" size="5" face="Microsoft JhengHei">证明如下 Proof as follows:</font></p>
+		<p style="line-height: 120%; text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+		<font face="微软雅黑" size="4"><span class>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#333333"> 如上图所示，晶列AB中，令BA绕A旋转θ，B点转到B'。令AB绕B旋转θ，A点转到A'。可以证明，A'B'所在的晶列与AB平行(证明略)，因此AB与A'B'是同族晶列。A'和B'原子间的距离与A和B原子间的距离满足：</font></span></font></p>
+		<p style="line-height: 120%; text-align: justify; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+		<font face="微软雅黑" size="4" color="#333333"><span class>As shown in the figure above, for 
+		the direction AB, let BA rotate by an angle<mi xmlns="http://www.w3.org/1998/Math/MathML">θ</mi> 
+		around A, causing point B to move to B'. Let AB rotate by an angle<mi xmlns="http://www.w3.org/1998/Math/MathML">θ</mi> 
+		around B, causing point A to move to A'. It can be proven that the 
+		crystal row containing A'B' is parallel to AB (proof omitted). 
+		Therefore, AB and A'B' belong to the same family of crystal rows. The 
+		distance between atoms A' and B' satisfies the following relationship 
+		with the distance between atoms A and B:</span></font></p>
+		<p align="center">
+			<font face="Times New Roman" size="4" color="#333333"><span class><i>d</i><sub>A'B'</sub> 
+			= <i>m</i><span lang="en">·</span><i>d</i><sub>AB</sub></span></font><p align="center">
+			<font face="Times New Roman" size="4" color="#333333"><span class><i>d</i><sub>A'B'</sub> 
+			= <i>d</i><sub>AB</sub> + 2<i>d</i><sub>AB</sub><span lang="en">·</span>cos(π-θ)</span></font><p align="center">
+		<p align="justify">
+			<font color="#333333">
+			<font face="微软雅黑" size="4">	  由上面两式，可以得到：
+			</font><span class><font face="微软雅黑" size="4">m 
+			= 1–2cosθ。由于m是整数，因此θ只能取特定值。<br>
+			&nbsp;cosθ只能取&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; 
+		0，&nbsp;&nbsp;&nbsp; 1/2,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -1/2,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1，&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -1</font></span></font><p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt"><span class>
+		<font face="微软雅黑" size="4" color="#333333">所以 θ 
+		角只能取&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2π/4,&nbsp; 
+		&nbsp; 2π/6,&nbsp; 
+		&nbsp;&nbsp; 2π/3,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+		0或2π,&nbsp;&nbsp;&nbsp; 
+		2π/2</font></span></p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+		<font face="Microsoft JhengHei" size="5" color="#6699FF">绕轴旋转的变换矩阵:</font></p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+		<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+		<a href="idx_main.htm">
+		<img border="0" src="back.png" width="43" height="43" align="right"></a></p>
+		</td>
+			
+		<td width="27">　</td>
+	</tr>
+	<tr>
+		<td width="26">　</td>
+		<td>
+		<p align="right"><font face="微软雅黑" color="#9966FF">Maintained by&nbsp;
+		<a style="text-decoration: none;" href="mailto:glv7@ncepu.edu.cn">Gang 
+		Lv*</a>. <br>
+		Latest updated 2026, 12, 29.</font></td>
+		<td width="27">　</td>
+	</tr>
+</table>
+<div class="gs_h gs_caphead      ">
+	<div class="gs_temp_content gs_temp_with_iv gs_temp_with_largeqna">
+		<div class="gs_caphead_main  ">
+			<div class="gs_text gs_mdr">
+				<div class="gs_p">
+　</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+</body>
+
+</html>

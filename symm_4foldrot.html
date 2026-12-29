@@ -1,0 +1,405 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<meta charset="UTF-8">
+<title>Crystal Structure in Solid State Physics with 3Dmol.js</title>
+<script src="./3Dmol-min.js"></script>
+</head>
+
+<body>
+<div align="center">
+<table border="0" width="87%" height="866">
+	<tr>
+		<td width="6%" height="84"></td>
+		<td height="84" colspan="2">
+		<p align="center">
+		  <b>
+		  <font color="#000099" size="6" face="Arial Unicode MS">4-Fold Rotoinversion</font></b><hr color="#6699FF"></td>
+		<td width="1%" height="84"></td>
+	</tr>
+	<tr>
+		<td width="6%" height="35"></td>
+		<td height="35" bgcolor="#F5F5F5" colspan="2"><font face="Arial Unicode MS" size="5" color="#00FF00">&#10070; </font>
+		<font face="Arial Unicode MS" size="5" color="#333333">4-Fold 
+		Rotoinversion, 四度旋转+反演 </font>
+		</td>
+		<td width="1%" height="35">
+		</td>
+	</tr>
+	<tr>
+		<td width="6%"></td>
+		<td width="61%"><font size="5" face="Arial Unicode MS"> </font>
+		<blockquote>
+<div id="container-01" class="mol-container" style="width: 900px; height: 720px"></div>
+<style>
+.mol-container {
+  position: relative;
+}
+</style>
+<script>
+  let element = document.querySelector('#container-01');
+  let config = { backgroundColor: '0xeeeeee' };
+  let viewer = $3Dmol.createViewer( element, config );
+//cubic atom  1-8
+//1  
+  viewer.addSphere({ center: {x: 5.0, y:-5.0, z: 5.0}, radius: 0.4, color: 'white' });
+  viewer.addLabel("1", {position: {x:5.0, y:-5.0, z:5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//1'
+  viewer.addSphere({ center: {x: 5.0, y: 5.0, z: 5.0}, radius: 0.4, color: 'gray', opacity: 0.6 });
+  viewer.addLabel("1'", {position: {x:5.0, y: 5.0, z:5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//2
+  viewer.addSphere({ center: {x:-5.0, y:-5.0, z:-5.0}, radius: 0.4, color: 'white' });
+  viewer.addLabel("2", {position: {x:-5.0, y:-5.0, z:-5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//2'
+  viewer.addSphere({ center: {x: 5.0, y:-5.0, z:-5.0}, radius: 0.4, color: 'gray', opacity: 0.6 });
+  viewer.addLabel("2'", {position: {x: 5.0, y:-5.0, z:-5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//3
+  viewer.addSphere({ center: {x:-5.0, y: 5.0, z: 5.0}, radius: 0.4, color: 'white' });
+  viewer.addLabel("3", {position: {x:-5.0, y: 5.0, z: 5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//3'
+  viewer.addSphere({ center: {x:-5.0, y:-5.0, z: 5.0}, radius: 0.4, color: 'gray', opacity: 0.6 });
+  viewer.addLabel("3'", {position: {x:-5.0, y:-5.0, z: 5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//4
+  viewer.addSphere({ center: {x: 5.0, y: 5.0, z:-5.0}, radius: 0.4, color: 'white' });
+  viewer.addLabel("4", {position: {x: 5.0, y: 5.0, z:-5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//4'
+  viewer.addSphere({ center: {x:-5.0, y: 5.0, z:-5.0}, radius: 0.4, color: 'gray', opacity: 0.6 });
+  viewer.addLabel("4'", {position: {x:-5.0, y: 5.0, z:-5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+
+  viewer.zoomTo();
+  viewer.render();
+  
+  
+//cubic  
+  viewer.addSphere({ center: {x: 10.0, y: 10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //a
+  viewer.addSphere({ center: {x: 10.0, y: 10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //b
+  viewer.addSphere({ center: {x:-10.0, y: 10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //c
+  viewer.addSphere({ center: {x:-10.0, y: 10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //d
+  viewer.addSphere({ center: {x:-10.0, y:-10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //e
+  viewer.addSphere({ center: {x:-10.0, y:-10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //f  
+  viewer.addSphere({ center: {x: 10.0, y:-10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //g
+  viewer.addSphere({ center: {x: 10.0, y:-10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //h
+
+//1-1'
+  viewer.addLine({
+  start: {x: 5.0, y:-5.0, z: 5.0},
+  end: {x: 5.0, y: 5.0, z: 5.0},
+  color: 'gray'
+  });  
+  
+//1'-3
+  viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 5.0},
+  end: {x:-5.0, y: 5.0, z: 5.0},
+  color: 'gray'
+  }); 
+
+//3-3'  
+  viewer.addLine({
+  start: {x:-5.0, y: 5.0, z: 5.0},
+  end: {x:-5.0, y:-5.0, z: 5.0},
+  color: 'gray'
+  }); 
+  
+ //3'-1 
+  viewer.addLine({
+  start: {x:-5.0, y:-5.0, z: 5.0},
+  end: {x: 5.0, y:-5.0, z: 5.0},
+  color: 'gray'
+  });  
+
+//2-2' 
+  viewer.addLine({
+  start: {x:-5.0, y:-5.0, z:-5.0},
+  end: {x: 5.0, y:-5.0, z:-5.0},
+  color: 'gray'
+  });      
+  
+ //2'-4
+  viewer.addLine({
+  start: {x: 5.0, y:-5.0, z:-5.0},
+  end: {x: 5.0, y: 5.0, z:-5.0},
+  color: 'gray'
+  }); 
+  
+//4-4'
+  viewer.addLine({
+  start: {x: 5.0, y: 5.0, z:-5.0},
+  end: {x:-5.0, y: 5.0, z:-5.0},
+  color: 'gray'
+  });   
+
+//4'-2 
+  viewer.addLine({
+  start: {x:-5.0, y: 5.0, z:-5.0},
+  end: {x:-5.0, y:-5.0, z:-5.0},
+  color: 'gray'
+  });    
+
+//2-3'
+  viewer.addLine({
+  start: {x:-5.0, y:-5.0, z:-5.0},
+  end: {x:-5.0, y:-5.0, z: 5.0},
+  color: 'gray'
+  }); 
+  
+//1-2'  
+  viewer.addLine({
+  start: {x: 5.0, y:-5.0, z: 5.0},
+  end: {x: 5.0, y:-5.0, z:-5.0},
+  color: 'gray'
+  });  
+  
+//1'-4  
+  viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 5.0},
+  end: {x: 5.0, y: 5.0, z:-5.0},
+  color: 'gray'
+  });  
+  
+//3-4'    
+  viewer.addLine({
+  start: {x:-5.0, y: 5.0, z: 5.0},
+  end: {x:-5.0, y: 5.0, z:-5.0},
+  color: 'gray'
+  });  
+  
+  viewer.render();  
+
+  
+ //circle 
+  viewer.addCylinder({
+    start: {x: 0.0, y: 0.0, z: 4.97},
+    end:   {x: 0.0, y: 0.0, z: 5.02},
+    radius: 7.07,
+    color: 'gray'
+});
+
+viewer.render();
+  viewer.addCylinder({
+    start: {x: 0.0, y: 0.0, z: -4.97},
+    end:   {x: 0.0, y: 0.0, z: -5.02},
+    radius: 7.07,
+    color: 'gray'
+});
+viewer.render();
+
+// ball
+  viewer.addSphere({ center: {x: 0.0, y: 0.0, z: 0.0}, radius: 8.66, color: 'lightgreen', opacity: 0.4 });  //draw a ball
+
+viewer.render();
+
+//xyz axis
+ viewer.addCylinder({start:{x: 0.000, y: 0.000, z: 0.000},
+                              end:{x: 10.000, y: 0.000, z: 0.000},
+                              radius:0.05,
+                              color:'red',
+                              fromCap:false,
+                              toCap:false});      //x-cylinder
+ viewer.addArrow({
+   start: {x: 9.5, y: 0.000, z: 0.000},
+   end: {x: 11.0, y: 0.000, z: 0.000},
+   color: 'red',
+   radius: 0.05,
+    fromCap: 1,
+    toCap: 1
+ });                                               //x-arrow
+
+ viewer.addCylinder({start:{x: 0.000, y: 0.000, z: 0.000},
+                              end:{x: 0, y: 10.000, z: 0.000},
+                              radius:0.05,
+                              color:'lightgreen',
+                              fromCap:false,
+                              toCap:false});      //y-cylinder
+ viewer.addArrow({
+   start: {x: 0.000, y: 9.500, z: 0.000},
+   end: {x: 0.000, y: 11.000, z: 0.000},
+   color: 'lightgreen',
+   radius: 0.05,
+    fromCap: 1,
+    toCap: 1
+ });                                               //y-arrow
+ 
+
+ viewer.addCylinder({start:{x: 0.000, y: 0.000, z:-10.000},
+                              end:{x: 0.000, y: 0.000, z: 10.000},
+                              radius:0.05,
+                              color:'blue',
+                              fromCap:false,
+                              toCap:false});      //b3-cylinder
+   viewer.addArrow({
+   start: {x: 0.000, y: 0.000, z: 9.5000},
+   end: {x: 0.000, y: 0.000, z: 11.000},
+   color: 'blue',
+   radius: 0.05,
+    fromCap: 1,
+    toCap: 1
+ });                                               //b3-arrow
+ 
+ viewer.render();
+ 
+// dot line   1'  ->  2
+viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 5.0},
+  end: {x:-5.0, y:-5.0, z:-5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+ 
+// dot line   2'  ->  3
+viewer.addLine({
+  start: {x: 5.0, y:-5.0, z:-5.0},
+  end: {x:-5.0, y: 5.0, z: 5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+
+// dot line   3'  ->  4
+viewer.addLine({
+  start: {x:-5.0, y:-5.0, z: 5.0},
+  end: {x: 5.0, y: 5.0, z:-5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+
+// dot line   4'  ->  1
+viewer.addLine({
+  start: {x:-5.0, y: 5.0, z:-5.0},
+  end: {x: 5.0, y:-5.0, z: 5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+
+// dot line   1  ->  3, 1' -> 3'
+viewer.addLine({
+  start: {x: 5.0, y:-5.0, z: 5.0},
+  end: {x:-5.0, y: 5.0, z: 5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 5.0},
+  end: {x:-5.0, y:-5.0, z: 5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+
+// dot line  2  ->  4, 2' -> 4'
+viewer.addLine({
+  start: {x:-5.0, y:-5.0, z:-5.0},
+  end: {x: 5.0, y: 5.0, z:-5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.addLine({
+  start: {x: 5.0, y:-5.0, z:-5.0},
+  end: {x:-5.0, y: 5.0, z:-5.0},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+
+viewer.render();
+
+						  
+viewer.addLabel("1st BZ of BCC", {position: {x: 6.0, y: -6.0, z: -6.0}, backgroundColor: 0x800080, backgroundOpacity: 0.8});							  
+viewer.render();
+
+
+</script>
+		</blockquote>
+		</td>
+<!--3d mol windows.-->
+		<td width="28%">
+			<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+			<font size="5" face="Arial Unicode MS" color="#00FF00">&#10070;</font><span style="font-size: 18.0pt; font-family: 微软雅黑; color: #FF0066">4度旋转(Rotation)+反演(Inversion)：</span></p>
+			<ul>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点1绕z轴旋转90<span lang="en">&ordm;</span>得到点1</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点2；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点2绕z轴旋转90<span lang="en">&ordm;</span>得到点2</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点3；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点3绕z轴旋转90<span lang="en">&ordm;</span>得到点3</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点4；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点4绕z轴旋转90<span lang="en">&ordm;</span>得到点4</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点1；</span></font></li>
+			</ul>
+			<p style="text-align: justify; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+			<font size="4" color="#333333" text-justify: inter-character><span style="font-family: 微软雅黑">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			因此我们讨论上述操作生成的点阵结构的对称性。可以从左侧3D图看出，按上述操作得到的是一个正四面体结构，</span></font><span style="font-family: 微软雅黑"><font size="4" color="#333333">正四面体既无四度轴，也没有反演中心。</font></span><font size="4" color="#333333"><span style="font-family: 微软雅黑">这些点的分布不能通过一个四度旋转(4)或一个中心反演(i)操作而复原，必须同时做4和i才能复原
+			。</span></font></p>
+			<p style="text-align: justify; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+			<p style="text-align: justify; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">　</p>
+			<p style="direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+			<font size="5" face="Arial Unicode MS" color="#00FF00">&#10070;</font><span style="font-size: 18.0pt; font-family: 微软雅黑; color: #33CC33">说明(Explanation)：</span></p>
+			<ul>
+				<li>
+				<p align="justify"><font size="4" color="#333333">
+				<span style="font-family: 微软雅黑">
+				正四面体既无4度旋转轴也没有反演中心，这四个点必须通过4度旋转和反演的联合操作复原；</span></font></p>
+				</li>
+				<li>
+				<p align="justify"><font size="4" color="#333333">
+				<span style="font-family: 微软雅黑">
+				尽管这四个点可以通过2度旋转复原，但是这四个点的结构并不能通过2度旋转而生成；</span></font></p></li>
+				<li>
+				<p align="justify"><font size="4" color="#333333">
+				<span style="font-family: 微软雅黑">
+				按照群的数学定义，对于这四个点，如果具有单一操作的对称性，即2度旋转，这四个点也应该具有2度旋转和其它对称操作（如i或m）组合构成操作的对称性(群的封闭性性质)，但是我们找不到其它的操作；</span></font></p></li>
+				<li>
+				<p align="justify"><font size="4" color="#333333">
+				<span style="font-family: 微软雅黑">
+				注：这四个点也可以通过四度旋转和镜像的复合操作得到，可以通过4度旋转加镜像反映的复合操作复原。<br>
+　</span></font></p></li>
+			</ul>
+			<p align="justify">
+			　</p>
+		</td>
+	<td width="1%"> </td>
+</tr>
+	<tr>
+		<td width="6%" height="45"> </td>
+		<td height="45" colspan="2">
+		  <blockquote>
+			<blockquote>
+				<hr>
+				<p align="right" title="WeChat: Scott_Lv">
+				<font face="Arial Unicode MS" color="#999999">
+				<a target="_blank" style="text-decoration: none;" href="http://3dmol.csb.pitt.edu/">3Dmol.js,</a>
+				<a target="_blank" style="text-decoration: none;" href="https://scott-lv.github.io/solidmol/">SolidMol,</a>
+				<a target="_blank" style="text-decoration: none;" href="https://scott-lv.github.io/solidbz/">SolidBZ</a>,
+				<a target="_blank" style="text-decoration: none;" href="https://www.hep.com.cn">HEP.cn, </a>
+				<a target="_blank" style="text-decoration: none;" href="http://www.moe.gov.cn/">MOE.gov.cn</a>,</font> <font face="Arial Unicode MS" color="#999999"> 
+				<a target="_blank"  style="text-decoration: none;" href="https://net.ncepu.edu.cn/">NCEPU(BD)</a>.&nbsp;
+				Maintained by&nbsp; <a href="mailto:glv7@ncepu.edu.cn">Scott Lv</a><font color="#999999"> 
+			: ) ,</font> updated 2026, 12, 2</font>7</blockquote>
+		  </blockquote>
+		</td>
+		<td width="1%" height="45"></td>
+	</tr>
+</table>
+
+</div>
+
+</body>
+
+</html>

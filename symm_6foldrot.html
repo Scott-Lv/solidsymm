@@ -1,0 +1,344 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<meta charset="UTF-8">
+<title>Crystal Symmetry in Solid State Physics with 3Dmol.js</title>
+<script src="./3Dmol-min.js"></script>
+</head>
+
+<body>
+<div align="center">
+<table border="0" width="87%" height="866">
+	<tr>
+		<td width="6%" height="84"></td>
+		<td height="84" colspan="2">
+		<p align="center">
+		  <b>
+		  <font color="#000099" size="6" face="Arial Unicode MS">6-Fold Rotoinversion</font></b><hr color="#6699FF"></td>
+		<td width="3%" height="84"></td>
+	</tr>
+	<tr>
+		<td width="6%" height="35"></td>
+		<td height="35" bgcolor="#F5F5F5" colspan="2"><font face="Arial Unicode MS" size="5" color="#00FF00">&#10070; </font>
+		<font face="Arial Unicode MS" size="5" color="#333333">6-Fold Rotoinversion, 六度旋转+反演 </font>
+		</td>
+		<td width="3%" height="35">
+		</td>
+	</tr>
+	<tr>
+		<td width="6%"></td>
+		<td width="61%"><font size="5" face="Arial Unicode MS"> </font>
+		<blockquote>
+<div id="container-01" class="mol-container" style="width: 900px; height: 720px"></div>
+<style>
+.mol-container {
+  position: relative;
+}
+</style>
+<script>
+  let element = document.querySelector('#container-01');
+  let config = { backgroundColor: '0xeeeeee' };
+  let viewer = $3Dmol.createViewer( element, config );
+//cubic atom  1-6 1'-6'
+//1  
+  viewer.addSphere({ center: {x: 0.00, y: 8.00, z: 6.00}, radius: 0.4, color: 'white' });
+  viewer.addLabel("1", {position: {x: 0.00, y: 8.00, z: 6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//1' 
+  viewer.addSphere({ center: {x:-6.928, y: 4.00, z: 6.00}, radius: 0.4, color: 'white', opacity: 0.4 });
+  viewer.addLabel("1'", {position: {x:-6.928, y: 4.00, z: 6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//2
+  viewer.addSphere({ center: {x: 6.928, y:-4.00, z: -6.00}, radius: 0.4, color: 'white' });
+  viewer.addLabel("2", {position: {x: 6.928, y:-4.00, z: -6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//2' 
+  viewer.addSphere({ center: {x: 6.928, y: 4.00, z: -6.00}, radius: 0.4, color: 'white', opacity: 0.4 });
+  viewer.addLabel("2'", {position: {x: 6.928, y: 4.00, z: -6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});							  
+//3
+  viewer.addSphere({ center: {x:-6.928, y:-4.00, z: 6.00}, radius: 0.4, color: 'white' });
+  viewer.addLabel("3", {position: {x: -6.928, y:-4.00, z: 6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});	
+//3'
+  viewer.addSphere({ center: {x: 0.00, y:-8.00, z:  6.00}, radius: 0.4, color: 'white', opacity: 0.4 });
+  viewer.addLabel("3'", {position: {x: 0.00, y:-8.00, z:  6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});	  
+//4
+  viewer.addSphere({ center: {x: 0.00, y: 8.00, z: -6.00}, radius: 0.4, color: 'white' });
+  viewer.addLabel("4", {position: {x: 0.00, y: 8.00, z: -6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});  
+//4'
+  viewer.addSphere({ center: {x:-6.928, y: 4.00, z:-6.00}, radius: 0.4, color: 'white', opacity: 0.4 });
+  viewer.addLabel("4'", {position: {x:-6.928, y: 4.00, z:-6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});
+//5
+  viewer.addSphere({ center: {x: 6.928, y:-4.00, z: 6.00}, radius: 0.4, color: 'white' });
+  viewer.addLabel("5", {position: {x: 6.928, y:-4.00, z: 6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});  
+//5'
+  viewer.addSphere({ center: {x: 6.928, y: 4.00, z: 6.00}, radius: 0.4, color: 'white', opacity: 0.4 });
+  viewer.addLabel("5'", {position: {x: 6.928, y: 4.00, z: 6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});
+//6
+  viewer.addSphere({ center: {x:-6.928, y:-4.00, z:-6.00}, radius: 0.4, color: 'white' });
+  viewer.addLabel("6", {position: {x:-6.928, y:-4.00, z:-6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});  
+//6'
+  viewer.addSphere({ center: {x: 0.00, y:-8.00, z:-6.00}, radius: 0.4, color: 'white' , opacity: 0.4 });
+  viewer.addLabel("6'", {position: {x: 0.00, y:-8.00, z:-6.00}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'black',fontSize: 20});
+  
+  viewer.zoomTo();
+  viewer.render();
+
+//Lable						  
+viewer.addLabel("6-Fold Rotoinversion", {position: {x: 7.0, y:-7.0, z:-7.0}, backgroundColor: 0x800080, backgroundOpacity: 0.8});							  
+viewer.render();
+  
+ //circle 
+  viewer.addCylinder({
+    start: {x: 0.0, y: 0.0, z: 5.98},
+    end:   {x: 0.0, y: 0.0, z: 6.02},
+    radius: 8,
+    color: 'gray'
+});
+  viewer.addCylinder({
+    start: {x: 0.0, y: 0.0, z: -5.98},
+    end:   {x: 0.0, y: 0.0, z: -6.02},
+    radius: 8,
+    color: 'gray'
+});
+viewer.render();
+
+// ball
+viewer.addSphere({ center: {x: 0.0, y: 0.0, z: 0.0}, radius: 10, color: 'lightgreen', opacity: 0.4 });  //draw a ball
+viewer.render();
+
+//xyz axis
+ viewer.addCylinder({start:{x: 0.000, y: 0.000, z: 0.000},
+                              end:{x: 12.000, y: 0.000, z: 0.000},
+                              radius:0.05,
+                              color:'red',
+                              fromCap:false,
+                              toCap:false});      //x-cylinder
+ viewer.addArrow({
+   start: {x: 11.5, y: 0.000, z: 0.000},
+   end: {x: 13.0, y: 0.000, z: 0.000},
+   color: 'red',
+   radius: 0.05,
+    fromCap: 1,
+    toCap: 1
+ });                                               //x-arrow
+
+ viewer.addCylinder({start:{x: 0.000, y: 0.000, z: 0.000},
+                              end:{x: 0, y: 12.000, z: 0.000},
+                              radius:0.05,
+                              color:'lightgreen',
+                              fromCap:false,
+                              toCap:false});      //y-cylinder
+ viewer.addArrow({
+   start: {x: 0.000, y: 11.500, z: 0.000},
+   end: {x: 0.000, y: 13.000, z: 0.000},
+   color: 'lightgreen',
+   radius: 0.05,
+    fromCap: 1,
+    toCap: 1
+ });                                               //y-arrow
+ 
+
+ viewer.addCylinder({start:{x: 0.000, y: 0.000, z:-12.000},
+                              end:{x: 0.000, y: 0.000, z: 12.000},
+                              radius:0.05,
+                              color:'blue',
+                              fromCap:false,
+                              toCap:false});      //b3-cylinder
+   viewer.addArrow({
+   start: {x: 0.000, y: 0.000, z: 11.5000},
+   end: {x: 0.000, y: 0.000, z: 13.000},
+   color: 'blue',
+   radius: 0.05,
+    fromCap: 1,
+    toCap: 1
+ });                                               //b3-arrow
+ 
+ viewer.render();
+ 
+// dot line   1  ->  4
+viewer.addLine({
+  start: {x: 0.00, y: 8.00, z: 6.00},
+  end: {x: 0.00, y:-8.00, z:-6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+// dot line   1'  ->   2
+viewer.addLine({
+  start: {x:-6.928, y: 4.00, z: 6.00},
+  end: {x: 6.928, y:-4.00, z: -6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+ 
+// dot line   2   ->   5
+viewer.addLine({
+  start: {x: 6.928, y: 4.00, z:-6.00},
+  end: {x:-6.928, y:-4.00, z: 6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+
+// dot line   3   ->    6
+viewer.addLine({
+  start: {x: 6.928, y:-4.00, z: 6.00},
+  end: {x:-6.928, y: 4.00, z:-6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+// dot line   3'   ->    4
+viewer.addLine({
+  start: {x: 0.00, y:-8.00, z:  6.00},
+  end: {x: 0.00, y: 8.00, z: -6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+
+// dot line   5'   ->    6
+viewer.addLine({
+  start: {x: 6.928, y: 4.00, z: 6.00},
+  end: {x:-6.928, y:-4.00, z:-6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+
+// dot line   120 degree
+//1
+viewer.addLine({
+  start: {x: 0.00, y: 8.00, z: 6.00},
+  end: {x:0.00, y: 0.00, z: 6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+//3
+viewer.addLine({
+  start: {x: 6.928, y:-4.00, z: 6.00},
+  end: {x:0.00, y: 0.00, z: 6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+//5
+viewer.addLine({
+  start: {x:-6.928, y:-4.00, z: 6.00},
+  end: {x:0.00, y: 0.00, z: 6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+
+//2
+viewer.addLine({
+  start: {x: 6.928, y: 4.00, z:-6.00},
+  end: {x:0.00, y: 0.00, z:-6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+//4
+viewer.addLine({
+  start: {x: 0.00, y:-8.00, z:-6.00},
+  end: {x:0.00, y: 0.00, z:-6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+//6
+viewer.addLine({
+  start: {x:-6.928, y: 4.00, z:-6.00},
+  end: {x:0.00, y: 0.00, z:-6.00},
+  color: 'green',
+  dashed: true,
+  radius: 0.1
+});
+viewer.render();
+
+</script>
+		</blockquote>
+		</td>
+<!--3d mol windows.-->
+		<td width="31%">
+			<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+			<font size="5" face="Arial Unicode MS" color="#FF0066">&#10070;</font><span style="font-size: 18.0pt; font-family: 微软雅黑; color: #FF0066">6度旋转(Rotation)+反演(Inversion)：</span></p>
+			<ul>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点1绕z轴旋转60<span lang="en">&ordm;</span>得到点1</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点2；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点2绕z轴旋转60<span lang="en">&ordm;</span>得到点2</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点3；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点3绕z轴旋转60<span lang="en">&ordm;</span>得到点3</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点4；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点4绕z轴旋转60<span lang="en">&ordm;</span>得到点4</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点5；</span></font></li>
+				<li>
+				<p style="text-align: left; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+				<font color="#558ED5" size="4"><span style="font-family: 微软雅黑">
+				点5绕z轴旋转60<span lang="en">&ordm;</span>得到点5</span><font face="Times New Roman">'</font><span style="font-family: 微软雅黑">，作中心反演得到点6；</span></font></li>
+			</ul>
+			<p style="text-align: justify; direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+			<font size="4" color="#333333" text-justify: inter-character><span style="font-family: 微软雅黑">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			因此我们讨论上述操作生成的点阵结构的对称性。可以从左侧3D图看出，按上述操作得到的结构，</span></font><font size="4" color="#333333"><span style="font-family: 微软雅黑">既有</span></font><span style="font-family: 微软雅黑"><font size="4" color="#333333">三度轴，也有反演中心。</font></span><font size="4" color="#333333"><span style="font-family: 微软雅黑">这个结构可以只通过一个三度旋转(3)或一个
+			镜像(m)操作而复原。自然界中的六方晶系晶体(</span></font><font size="4" color="#333333" text-justify: inter-character><span style="font-family: 微软雅黑">hexagonal 
+			crystal system</span></font><font size="4" color="#333333"><span style="font-family: 微软雅黑">)具有这种对称性
+			，如下图所示。</span></font></p>
+			<p align="center">
+			<img border="0" src="Hexagonal_Crystal_System.png" width="310" height="257"></p>
+			<p style="direction: ltr; unicode-bidi: embed; word-break: normal; punctuation-wrap: hanging; margin-left: 0in; margin-top: 0pt; margin-bottom: 0pt">
+			<font size="5" face="Arial Unicode MS" color="#00FF00">&#10070;</font><span style="font-size: 18.0pt; font-family: 微软雅黑; color: #33CC33">说明(Explanation)：</span></p>
+			<ul>
+				<li>
+				<p align="justify"><font size="4" color="#333333">
+				<span style="font-family: 微软雅黑">
+				这种结构也可以通过3度旋转+镜像的操作(Rotoreflection)来获得；</span></font></p>
+				</li>
+			</ul>
+			<p align="center">
+			　</p>
+		</td>
+	<td width="3%"> </td>
+</tr>
+	<tr>
+		<td width="6%" height="45"> </td>
+		<td height="45" colspan="2">
+		  <blockquote>
+			<blockquote>
+				<hr>
+				<p align="right" title="WeChat: Scott_Lv">
+				<font face="Arial Unicode MS" color="#999999">
+				<a target="_blank" style="text-decoration: none;" href="http://3dmol.csb.pitt.edu/">3Dmol.js,</a>
+				<a target="_blank" style="text-decoration: none;" href="https://scott-lv.github.io/solidmol/">SolidMol,</a>
+				<a target="_blank" style="text-decoration: none;" href="https://scott-lv.github.io/solidbz/">SolidBZ</a>,
+				<a target="_blank" style="text-decoration: none;" href="https://www.hep.com.cn">HEP.cn, </a>
+				<a target="_blank" style="text-decoration: none;" href="http://www.moe.gov.cn/">MOE.gov.cn</a>,</font> <font face="Arial Unicode MS" color="#999999"> 
+				<a target="_blank"  style="text-decoration: none;" href="https://net.ncepu.edu.cn/">NCEPU(BD)</a>.&nbsp;
+				Maintained by&nbsp; <a href="mailto:glv7@ncepu.edu.cn">Scott Lv</a><font color="#999999"> 
+			: ) ,</font> updated 2026, 12, 28</font>
+				<font face="Arial Unicode MS"></font>
+			</blockquote>
+		  </blockquote>
+		</td>
+		<td width="3%" height="45"></td>
+	</tr>
+</table>
+
+</div>
+
+</body>
+
+</html>

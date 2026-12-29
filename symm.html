@@ -1,0 +1,505 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<meta charset="UTF-8">
+<title>Crystal Structure in Solid State Physics with 3Dmol.js</title>
+<script src="./3Dmol-min.js"></script>
+</head>
+
+<body>
+<div align="center">
+<table border="0" width="87%" height="866">
+	<tr>
+		<td width="6%" height="84"></td>
+		<td height="84" colspan="2">
+		<p align="center">
+		  <b>
+		  <font color="#6699FF" size="6" face="Arial Unicode MS">First Brillouin Zone in Solid State Physics</font></b><hr color="#6699FF"></td>
+		<td width="3%" height="84"></td>
+	</tr>
+	<tr>
+		<td width="6%" height="35"></td>
+		<td height="35" bgcolor="#F5F5F5" colspan="2"><font face="Arial Unicode MS" size="5" color="#00FF00">&#10070; </font>
+		<font face="Arial Unicode MS" size="5" color="#808080">First Brillouin Zone of BCC structure, 
+		<br>
+&nbsp;&nbsp;&nbsp; k points path:  Gamma-H-N-Gamma, Gamma-P-H  |  P-N </font>
+		</td>
+		<td width="3%" height="35">
+		</td>
+	</tr>
+	<tr>
+		<td width="6%"></td>
+		<td width="57%"><font size="5" face="Arial Unicode MS"> </font>
+		<blockquote>
+<div id="container-01" class="mol-container" style="width: 989px; height: 730px"></div>
+<style>
+.mol-container {
+  width: 1000px;
+  height:1000px;
+  position: relative;
+}
+</style>
+<script>
+  let element = document.querySelector('#container-01');
+  let config = { backgroundColor: '0xeeeeee' };
+  let viewer = $3Dmol.createViewer( element, config );
+//cubic atom  1-8
+//1 up bz
+  viewer.addSphere({ center: {x:0.0, y: 0.0, z:10.0}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("1", {position: {x:0.0, y: 0.0, z:10.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//2 down -bz
+  viewer.addSphere({ center: {x:0.0, y: 0.0, z:-10.0}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("2", {position: {x:0.0, y: 0.0, z:-10.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//3 H
+  viewer.addSphere({ center: {x: 10.0, y: 0.0, z:0.0}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("3", {position: {x: 10.0, y: 0.0, z:0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//4 Ha
+  viewer.addSphere({ center: {x: 0.0, y: 10.0, z:0.0}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("4", {position: {x: 0.0, y: 10.0, z:0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//5 Hb
+  viewer.addSphere({ center: {x:-10.0, y:0.0, z:0.0}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("5", {position: {x:-10.0, y:0.0, z:0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//6 Hc
+  viewer.addSphere({ center: {x:0.0, y:-10.0, z:0.0}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("6", {position: {x:0.0, y:-10.0, z:0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//7 P
+  viewer.addSphere({ center: {x:5, y: 5, z:5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("7", {position: {x:5, y: 5, z:5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//8 Pa
+  viewer.addSphere({ center: {x:-5, y: 5, z:5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("8", {position: {x:-5, y: 5, z: 5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//9 Pb
+  viewer.addSphere({ center: {x:-5, y: -5, z:5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("9", {position: {x:-5, y: -5, z:5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//10 Pc
+  viewer.addSphere({ center: {x:5, y: -5, z:5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("10", {position: {x:5, y: -5, z:5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//11 Pd
+  viewer.addSphere({ center: {x:5, y: 5, z:-5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("11", {position: {x:5, y: 5, z:-5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//12 Pe
+  viewer.addSphere({ center: {x:-5, y: 5, z:-5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("12", {position: {x:-5, y: 5, z:-5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//13
+  viewer.addSphere({ center: {x:-5, y:-5, z:-5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("13", {position: {x:-5, y:-5, z:-5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+//14
+  viewer.addSphere({ center: {x:5, y:-5, z:-5}, radius: 0.01, color: 'pink' });
+  viewer.addLabel("14", {position: {x:5, y:-5, z:-5}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'pink',fontSize: 12});							  
+
+  viewer.zoomTo();
+  viewer.render();
+
+//cubic cylinder
+//atom1-4,1-2,1-5
+//          viewer.addCylinder({start:{x:-2.6480, y: 2.5700, z:-1.4280},
+//                              end:{x: 1.4970, y: 5.5235, z:-3.9028},
+//                              radius:0.06,
+//                              color:'white',
+//                              fromCap:false,
+//                              toCap:false});
+
+							  
+viewer.addLabel("1st BZ of BCC", {position: {x: 10.0, y: -10.0, z: -10.0}, backgroundColor: 0x800080, backgroundOpacity: 0.8});							  
+					  
+viewer.render();
+//viewer.addLine({color:'red',start:{x:-1.644, y: 3.072, z:-1.454},end:{x:6.8650,y:0.3835,z: -1.0468}});
+//        viewer.setStyle({}, {stick: {radius: 1}});
+							  
+//viewer.render();
+//  viewer.zoom(0.8, 1000);
+  
+  
+//XYZ axis                                                   
+ viewer.addCurve({points: [{x:0.0,y:0.0,z:0.0}, {x:10.0,y: 0.0,z: 0.0}, {x:12.6,y: 0.0,z: 0.0}],  radius:0.01, fromArrow:false,  toArrow: false, color:'lightred', });
+ viewer.addCurve({points: [{x:0.0,y:0.0,z:0.0}, {x: 0.0,y:10.0,z: 0.0}, {x: 0.0,y:12.6,z: 0.0}],  radius:0.01, fromArrow:false,  toArrow: false, color:'lightgreen', });
+ viewer.addCurve({points: [{x:0.0,y:0.0,z:0.0}, {x: 0.0,y: 0.0,z:10.0}, {x: 0.0,y: 0.0,z:12.6}],  radius:0.01, fromArrow:false,  toArrow: false, color:'lightblue', });
+ viewer.render();
+
+
+  viewer.addLabel("x", {position: {x:14.0,y: 0.0,z: 0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'red',fontSize: 20});							  
+  viewer.addLabel("y", {position: {x: 0.0,y:14.0,z: 0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'green',fontSize: 20});							  
+  viewer.addLabel("z", {position: {x: 0.3,y: 0.3,z:12.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'blue',fontSize: 20});							  
+
+viewer.render(); 
+
+//viewer.addArrow({
+//  start: {x:  12.0, y: 0.0, z: 0.0},
+//   end: {x: 14.0, y:  0.0, z:  0.0},
+//   color: 'red',
+//   radius: 0.05,
+//   fromCap: 3,
+//   toCap: 3
+// });
+//  viewer.addArrow({
+//   start: {x: 0.0, y: 12.0, z: 0.0},
+//   end: {x: 0.0, y: 14.0, z:  0.0},
+//   color: 'lightgreen',
+//  radius: 0.05,
+//  fromCap: 3,
+//  toCap: 3
+// });
+//  viewer.addArrow({
+//   start: {x: 0.0, y: 0.0, z: 12.0},
+//   end: {x: 0.0, y:  0.0, z:  14.0},
+//   color: 'blue',
+//   radius: 0.05,
+//   fromCap: 3,
+//   toCap: 3
+// });
+ 
+ // b1,b2,b3
+  viewer.addLabel("b1", {position: {x: 0.0,y:10.4,z:10.4}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'red',fontSize: 20});							  
+  viewer.addLabel("b2", {position: {x:10.4,y: 0.0,z:10.4}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'green',fontSize: 20});							  
+  viewer.addLabel("b3", {position: {x:10.4,y:10.4,z: 0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'blue',fontSize: 20});	
+ 
+  viewer.addCylinder({start: {x: 0.0, y: 0.0, z: 0.0}, end: {x: 0.0,y: 8.0,z: 8.0},  radius:0.05,  color:'red',  fromCap:false, toCap:false});
+  viewer.addCylinder({start: {x: 0.0, y: 0.0, z: 0.0}, end: {x: 8.0,y: 0.0,z: 8.0},  radius:0.05,  color:'lightgreen',  fromCap:false, toCap:false});
+  viewer.addCylinder({start: {x: 0.0, y: 0.0, z: 0.0}, end: {x: 8.0,y: 8.0,z: 0.0},  radius:0.05,  color:'blue',  fromCap:false, toCap:false});
+
+ viewer.addArrow({
+   start: {x: 0.0, y: 8.0, z: 8.0},
+   end: {x: 0.0, y: 10.0, z: 10.0},
+   color: 'red',
+   radius: 0.05,
+   fromCap: 3,
+   toCap: 3
+ });     //b1
+ 
+  viewer.addArrow({
+   start: {x: 8.0, y: 0.0, z: 8.0},
+   end: {x:10.0, y:  0.0, z:10.0},
+   color: 'lightgreen',
+   radius: 0.05,
+   fromCap: 3,
+   toCap: 3
+ });     //b2
+ 
+  viewer.addArrow({
+   start: {x: 8.0, y: 8.0, z: 0.0},
+   end: {x:10.0, y:10.0, z:  0.0},
+   color: 'blue',
+   radius: 0.05,
+   fromCap: 3,
+   toCap: 3
+ });     //b3
+
+//PATH
+  viewer.addSphere({ center: {x: 0.0, y: 0.0, z: 0.0}, radius: 0.07, color: 'red' });   //gamma
+  viewer.addSphere({ center: {x: 0.0, y:10.0, z: 0.0}, radius: 0.07, color: 'red' });   //H
+  viewer.addSphere({ center: {x: 5.0, y: 5.0, z: 0.0}, radius: 0.07, color: 'red' });   //N
+  viewer.addSphere({ center: {x: 5.0, y: 5.0, z: 5.0}, radius: 0.07, color: 'red' });   //P
+  viewer.addLabel("Gamma", {position: {x: 0.0, y: 0.0, z: 0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'red',fontSize: 30});							  
+  viewer.addLabel("H", {position: {x: 0.0, y:10.0, z: 0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'red',fontSize: 30});							  
+  viewer.addLabel("N", {position: {x: 5.0, y: 5.0, z: 0.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'red',fontSize: 30});							  
+  viewer.addLabel("P", {position: {x: 5.0, y: 5.0, z: 5.0}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.1,fontColor: 'red',fontSize: 30});		
+
+ viewer.addLine({
+  start: {x: 0.0, y: 0.0, z: 0.0},
+  end: {x: 0.0, y:10.0, z: 0.0},
+  color: 'red',
+  radius: 0.5,
+});  //gamma to H
+// viewer.addCylinder({  start: {x: 0.0, y: 0.0, z: 0.0},
+//             end: {x: 0.0, y:10.0, z: 0.0},
+//             radius:0.04,
+//             color:'red',
+//             fromCap:false,
+//             toCap:false});
+
+ viewer.addLine({
+  start: {x: 0.0, y: 0.0, z: 0.0},
+  end: {x: 5.0, y: 5.0, z: 5.0},
+  color: 'red',
+  radius: 0.5,
+});  //gamma to P
+
+ viewer.addLine({
+  start: {x: 0.0, y: 0.0, z: 0.0},
+  end: {x: 5.0, y: 5.0, z: 0.0},
+  color: 'red'
+});  //gamma to N
+
+ viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 0.0},
+  end: {x: 5.0, y: 5.0, z: 5.0},
+  color: 'red'
+});  //N to P
+
+ viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 0.0},
+  end: {x: 0.0, y:10.0, z: 0.0},
+  color: 'red'
+});  //N to H
+
+// viewer.addCylinder({start: {x: 5.0, y: 5.0, z: 0.0},
+//             end: {x:10.0, y: 0.0, z: 0.0},
+//             radius:0.04,
+//             color:'red',
+//             fromCap:false,
+//             toCap:false});
+//viewer.render();  //N to H
+
+ viewer.addLine({
+  start: {x: 5.0, y: 5.0, z: 5.0},
+  end: {x: 0.0, y:10.0, z: 0.0},
+  color: 'red'
+});  //P to H
+viewer.render();
+
+
+// viewer.addCylinder({start:{x:10.0, y: 0.0, z: 0.0},
+//                    end:{x: 5.0, y: 5.0, z: 5.0},
+//                    radius:0.04,
+//                    color:'red',
+//                    fromCap:false,
+//                    toCap:false});
+//viewer.render();  //P to H
+
+ viewer.render(); 
+  
+//add plane
+function triangle(viewer) {
+        var vertices = [];
+        var normals = [];
+//        var colors = [];
+
+        //triangle
+        vertices.push(new $3Dmol.Vector3(  0.0,  0.0, 10.0));   //1
+        vertices.push(new $3Dmol.Vector3(  0.0,  0.0,-10.0));   //2
+        vertices.push(new $3Dmol.Vector3( 10.0,  0.0,  0.0));   //3
+		vertices.push(new $3Dmol.Vector3(  0.0, 10.0,  0.0));   //4
+		vertices.push(new $3Dmol.Vector3(-10.0,  0.0,  0.0));   //5
+		vertices.push(new $3Dmol.Vector3(  0.0,-10.0,  0.0));   //6		
+        vertices.push(new $3Dmol.Vector3(  5.0,  5.0,  5.0));   //7
+        vertices.push(new $3Dmol.Vector3( -5.0,  5.0,  5.0));   //8
+        vertices.push(new $3Dmol.Vector3( -5.0, -5.0,  5.0));   //9
+		vertices.push(new $3Dmol.Vector3(  5.0, -5.0,  5.0));   //10
+		vertices.push(new $3Dmol.Vector3(  5.0,  5.0, -5.0));   //11
+		vertices.push(new $3Dmol.Vector3( -5.0,  5.0, -5.0));   //12	
+		vertices.push(new $3Dmol.Vector3( -5.0, -5.0, -5.0));   //13
+		vertices.push(new $3Dmol.Vector3(  5.0, -5.0, -5.0));   //14	
+
+//9
+//  viewer.addSphere({ center: {x: 0.9260, y: 3.8560, z:-0.3520}, radius: 0.2, color: '0xacd598' });
+//  viewer.addLabel("9", {position: {x: 0.9260, y: 3.8560, z:-0.3520}, backgroundColor: 0xeeeeee, backgroundOpacity: 0.2});							  
+
+        var faces1 = [ 0,9,6 ];
+        var faces2 = [ 2,9,6 ];
+
+        var faces3 = [ 0,6,7 ];
+        var faces4 = [ 3,6,7 ];
+		
+        var faces5 = [ 0,7,8 ];
+        var faces6 = [ 4,7,8 ];
+		
+        var faces7 = [ 0,8,9 ];
+        var faces8 = [ 5,8,9 ];
+		
+        var faces9 = [ 2,13,10 ];
+        var faces10 = [ 1,13,10 ];	
+
+        var faces11 = [ 3,10,11 ];
+        var faces12 = [ 1,10,11 ];		
+		
+        var faces13 = [ 4,11,12 ];
+        var faces14 = [ 1,11,12 ];	
+		
+        var faces15 = [ 5,12,13 ];
+        var faces16 = [ 1,12,13 ];	
+		
+        var faces17 = [ 6,2,3 ];
+        var faces18 = [ 10,2,3 ];	
+		
+        var faces19 = [ 7,3,4 ];
+        var faces20 = [ 11,3,4 ];	
+		
+        var faces21 = [ 8,4,5 ];
+        var faces22 = [ 12,4,5 ];			
+		
+        var faces23 = [ 9,5,2 ];
+        var faces24 = [ 13,5,2 ];
+		
+        var spec1 = {vertexArr:vertices, faceArr:faces1, color:'red', opacity: 0.5};
+ 		var spec2 = {vertexArr:vertices, faceArr:faces2, color:'red', opacity: 0.5};
+        var spec3 = {vertexArr:vertices, faceArr:faces3, color:'red', opacity: 0.5};
+ 		var spec4 = {vertexArr:vertices, faceArr:faces4, color:'red', opacity: 0.5};
+        var spec5 = {vertexArr:vertices, faceArr:faces5, color:'red', opacity: 0.5};
+ 		var spec6 = {vertexArr:vertices, faceArr:faces6, color:'red', opacity: 0.5};
+        var spec7 = {vertexArr:vertices, faceArr:faces7, color:'red', opacity: 0.5};
+ 		var spec8 = {vertexArr:vertices, faceArr:faces8, color:'red', opacity: 0.5};
+        var spec9 = {vertexArr:vertices, faceArr:faces9, color:'red', opacity: 0.5};
+ 		var spec10 = {vertexArr:vertices, faceArr:faces10, color:'red', opacity: 0.5};
+        var spec11 = {vertexArr:vertices, faceArr:faces11, color:'red', opacity: 0.5};
+ 		var spec12 = {vertexArr:vertices, faceArr:faces12, color:'red', opacity: 0.5};
+        var spec13 = {vertexArr:vertices, faceArr:faces13, color:'red', opacity: 0.5};
+ 		var spec14 = {vertexArr:vertices, faceArr:faces14, color:'red', opacity: 0.5};
+        var spec15 = {vertexArr:vertices, faceArr:faces15, color:'red', opacity: 0.5};
+ 		var spec16 = {vertexArr:vertices, faceArr:faces16, color:'red', opacity: 0.5};
+        var spec17 = {vertexArr:vertices, faceArr:faces17, color:'red', opacity: 0.5};
+ 		var spec18 = {vertexArr:vertices, faceArr:faces18, color:'red', opacity: 0.5};
+        var spec19 = {vertexArr:vertices, faceArr:faces19, color:'red', opacity: 0.5};
+ 		var spec20 = {vertexArr:vertices, faceArr:faces20, color:'red', opacity: 0.5};
+        var spec21 = {vertexArr:vertices, faceArr:faces21, color:'red', opacity: 0.5};
+ 		var spec22 = {vertexArr:vertices, faceArr:faces22, color:'red', opacity: 0.5};
+        var spec23 = {vertexArr:vertices, faceArr:faces23, color:'red', opacity: 0.5};
+ 		var spec24 = {vertexArr:vertices, faceArr:faces24, color:'red', opacity: 0.5};		
+		
+        viewer.addCustom(spec1);
+ 		viewer.addCustom(spec2);
+        viewer.addCustom(spec3);
+ 		viewer.addCustom(spec4);
+        viewer.addCustom(spec5);
+ 		viewer.addCustom(spec6);
+        viewer.addCustom(spec7);
+ 		viewer.addCustom(spec8);
+        viewer.addCustom(spec9);
+ 		viewer.addCustom(spec10);
+        viewer.addCustom(spec11);
+ 		viewer.addCustom(spec12);
+        viewer.addCustom(spec13);
+ 		viewer.addCustom(spec14);
+        viewer.addCustom(spec15);
+ 		viewer.addCustom(spec16);
+        viewer.addCustom(spec17);
+ 		viewer.addCustom(spec18);
+        viewer.addCustom(spec19);
+ 		viewer.addCustom(spec20);
+        viewer.addCustom(spec21);
+ 		viewer.addCustom(spec22);
+        viewer.addCustom(spec23);
+ 		viewer.addCustom(spec24);				
+    }
+    triangle(viewer);
+    viewer.render();  
+  
+//cubic  
+  viewer.addSphere({ center: {x: 10.0, y: 10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //a
+  viewer.addSphere({ center: {x: 10.0, y: 10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //b
+  viewer.addSphere({ center: {x:-10.0, y: 10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //c
+  viewer.addSphere({ center: {x:-10.0, y: 10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //d
+  viewer.addSphere({ center: {x:-10.0, y:-10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //e
+  viewer.addSphere({ center: {x:-10.0, y:-10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //f  
+  viewer.addSphere({ center: {x: 10.0, y:-10.0, z: 10.0}, radius: 0.01, color: 'pink' });  //g
+  viewer.addSphere({ center: {x: 10.0, y:-10.0, z:-10.0}, radius: 0.01, color: 'pink' });  //h
+  
+  viewer.addLine({
+  start: {x: 10.0, y: 10.0, z: 10.0},
+  end: {x: 10.0, y: 10.0, z:-10.0},
+  color: 'gray'
+  });  //a-b
+  viewer.addLine({
+  start: {x: 10.0, y: 10.0, z: 10.0},
+  end: {x:-10.0, y: 10.0, z: 10.0},
+  color: 'gray'
+  });  //a-c
+  viewer.addLine({
+  start: {x: 10.0, y: 10.0, z: 10.0},
+  end: {x: 10.0, y:-10.0, z: 10.0},
+  color: 'gray'
+  });  //a-g
+  
+  viewer.addLine({
+  start: {x: 10.0, y: 10.0, z:-10.0},
+  end: {x:-10.0, y: 10.0, z:-10.0},
+  color: 'gray'
+  });  //b-d  
+  viewer.addLine({
+  start: {x: 10.0, y: 10.0, z:-10.0},
+  end: {x: 10.0, y:-10.0, z:-10.0},
+  color: 'gray'
+  });  //b-h    
+  
+  viewer.addLine({
+  start: {x:-10.0, y: 10.0, z: 10.0},
+  end: {x:-10.0, y: 10.0, z:-10.0},
+  color: 'gray'
+  });  //c-d      
+  viewer.addLine({
+  start: {x:-10.0, y: 10.0, z: 10.0},
+  end: {x:-10.0, y:-10.0, z: 10.0},
+  color: 'gray'
+  });  //c-e  
+
+  viewer.addLine({
+  start: {x:-10.0, y: 10.0, z:-10.0},
+  end: {x:-10.0, y:-10.0, z:-10.0},
+  color: 'gray'
+  });  //d-f   
+  
+  viewer.addLine({
+  start: {x:-10.0, y:-10.0, z: 10.0},
+  end: {x:-10.0, y:-10.0, z:-10.0},
+  color: 'gray'
+  });  //e-f  
+  viewer.addLine({
+  start: {x:-10.0, y:-10.0, z: 10.0},
+  end: {x: 10.0, y:-10.0, z: 10.0},
+  color: 'gray'
+  });  //e-g  
+  
+  viewer.addLine({
+  start: {x:-10.0, y:-10.0, z:-10.0},
+  end: {x: 10.0, y:-10.0, z:-10.0},
+  color: 'gray'
+  });  //f-h  
+  
+  viewer.addLine({
+  start: {x: 10.0, y:-10.0, z: 10.0},
+  end: {x: 10.0, y:-10.0, z:-10.0},
+  color: 'gray'
+  });  //g-h  
+  
+  viewer.render();  
+</script>
+		</blockquote>
+		</td>
+<!--3d mol windows.-->
+		<td width="24%">
+			<p align="center">
+			<img border="0" src="kpath_bcc.gif" width="395" height="737"></p>
+		</td>
+	<td width="3%"> </td>
+</tr>
+	<tr>
+		<td width="6%" height="45"> </td>
+		<td height="45" colspan="2">
+		  <blockquote>
+			<blockquote>
+				<hr>
+				<p align="right" title="WeChat: Scott_Lv">
+				<font face="Arial Unicode MS" color="#999999">
+				<a target="_blank" style="text-decoration: none;" href="http://3dmol.csb.pitt.edu/">3Dmol.js,</a>
+				<a target="_blank" style="text-decoration: none;" href="https://scott-lv.github.io/solidmol/">SolidMol,</a>
+				<a target="_blank" style="text-decoration: none;" href="https://www.hep.com.cn">HEP.cn, </a>
+				<a target="_blank" style="text-decoration: none;" href="http://www.moe.gov.cn/">MOE.gov.cn</a>,</font> <font face="Arial Unicode MS" color="#999999"> 
+				<a target="_blank"  style="text-decoration: none;" href="https://net.ncepu.edu.cn/">NCEPU(BD)</a>.&nbsp;
+				Maintained by&nbsp; <a href="mailto:glv7@ncepu.edu.cn">Scott Lv</a><font color="#999999">* 
+			: ) ,Yuechao Liu,</font> Lu Huang, Yutong Tang,&nbsp; updated 2026, 09, 07</font>
+			</blockquote>
+		  </blockquote>
+		</td>
+		<td width="3%" height="45"></td>
+	</tr>
+</table>
+
+</div>
+
+</body>
+
+</html>
